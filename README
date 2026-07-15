@@ -1,0 +1,63 @@
+# 🌐 Personal Portfolio Website
+
+A responsive personal portfolio website built using **HTML, CSS, and JavaScript** to showcase my skills, projects, education, and contact information.
+
+## 🚀 Features
+
+- Responsive Design
+- Mobile Navigation Menu
+- Smooth Scrolling
+- Typing Animation
+- Scroll Reveal Animation
+- Skills & Projects Showcase
+- Experience & Education Timeline
+- Contact Section
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Font Awesome
+- Google Fonts
+
+## 📂 Project Structure
+
+```
+Portfolio/
+│── index.html
+│── style.css
+│── script.js
+│── README.md
+```
+
+## 📸 Projects
+
+- Event Management System
+- Men's Fashion E-Commerce
+- Flappy Bird Game
+- Weather App
+- EscapeRealm
+
+## ▶️ How to Run
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/ramappayaragudri1/Portfolio.git
+```
+
+2. Open the project folder.
+
+3. Open **index.html** in your browser.
+
+## 👨‍💻 Author
+
+**Ramappa Yaragudri**
+
+- GitHub: https://github.com/ramappayaragudri1
+- LinkedIn: https://www.linkedin.com/in/ramappa-yaragudri
+- Email: rameshyaragudri101@gmail.com
+
+---
+⭐ If you like this project, don't forget to star the repository!
